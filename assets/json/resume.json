@@ -115,7 +115,7 @@
     }
   ],
   "publications": [
-        {
+    {
       "name": "CardioDrift: Automatic Cardiac Motion Tracking on a 3D Atlas Mesh via Shape-aware Coherent Point Drift with Slice Shift Correction",
       "publisher": "arXiv preprint",
       "releaseDate": "2026",
@@ -124,39 +124,44 @@
     },
     {
       "name": "CardioMorphNet: Cardiac Motion Prediction using a Shape-guided Bayesian Recurrent Deep Network",
-      "publisher": "arXiv preprint (Submitted to Medical Image Analysis)",
-      "releaseDate": "2025",
-      "url": "https://arxiv.org/abs/2508.20734",
+      "publisher": "Medical Image Analysis, vol. 113, 104149",
+      "releaseDate": "2026",
+      "url": "https://doi.org/10.1016/j.media.2026.104149",
       "summary": "R. Akbari Movahed, A. Rezaee, A. Zakeri, C. Berry, E. S. L. Ho, A. Gooya"
     },
     {
       "name": "Automated Major Depressive Disorder Diagnosis using a Dual-input Deep Learning Model and Image Generation from EEG Signals",
       "publisher": "Waves in Random and Complex Media",
       "releaseDate": "2023",
+      "url": "https://doi.org/10.1080/17455030.2023.2187237",
       "summary": "A. Afzali, A. Khaleghi, B. Hatef, R. Akbari Movahed, G. Pirzad Jahromi"
     },
     {
       "name": "A Major Depressive Disorder Diagnosis Approach based on EEG Signals using Dictionary Learning and Functional Connectivity Features",
       "publisher": "Physical and Engineering Sciences in Medicine",
       "releaseDate": "2022",
+      "url": "https://doi.org/10.1007/s13246-022-01135-1",
       "summary": "R. A. Movahed, G. P. Jahromi, S. Shahyad, G. H. Meftahi"
     },
     {
       "name": "Automatic Diagnosis of Mild Cognitive Impairment based on Spectral, Functional Connectivity, and Nonlinear EEG-based Features",
       "publisher": "Computational and Mathematical Methods in Medicine",
       "releaseDate": "2022",
+      "url": "https://doi.org/10.1155/2022/2014001",
       "summary": "R. A. Movahed, M. Rezaeian"
     },
     {
       "name": "A Major Depressive Disorder Classification Framework based on EEG Signals using Statistical, Spectral, Wavelet, Functional Connectivity, and Nonlinear Analysis",
       "publisher": "Journal of Neuroscience Methods",
       "releaseDate": "2021",
+      "url": "https://doi.org/10.1016/j.jneumeth.2021.109209",
       "summary": "R. A. Movahed, G. P. Jahromi, S. Shahyad, G. H. Meftahi"
     },
     {
       "name": "Automatic Segmentation of Sperm's Parts in Microscopic Images of Human Semen Smears using Concatenated Learning Approaches",
       "publisher": "Computers in Biology and Medicine",
       "releaseDate": "2019",
+      "url": "https://doi.org/10.1016/j.compbiomed.2019.04.032",
       "summary": "R. A. Movahed, E. Mohammadi, M. Orooji"
     },
     {
@@ -181,6 +186,7 @@
       "name": "A Learning-based Framework for the Automatic Segmentation of Human Sperm Head, Acrosome and Nucleus",
       "publisher": "2018 25th National and 3rd International Iranian Conference on Biomedical Engineering (ICBME), IEEE",
       "releaseDate": "2018",
+      "url": "https://doi.org/10.1109/ICBME.2018.8703544",
       "summary": "R. A. Movahed, M. Orooji"
     }
   ],
