@@ -115,6 +115,13 @@
     }
   ],
   "publications": [
+        {
+      "name": "CardioDrift: Automatic Cardiac Motion Tracking on a 3D Atlas Mesh via Shape-aware Coherent Point Drift with Slice Shift Correction",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2611.06664",
+      "summary": "R. Akbari Movahed, A. Rezaee, S. Alamri, E. S. L. Ho, F. Deligianni, A. Gooya"
+    },
     {
       "name": "CardioMorphNet: Cardiac Motion Prediction using a Shape-guided Bayesian Recurrent Deep Network",
       "publisher": "arXiv preprint (Submitted to Medical Image Analysis)",
